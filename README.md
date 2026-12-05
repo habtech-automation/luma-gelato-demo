@@ -1,4 +1,3 @@
-# LUMA Gelato, Brisbane demo website
+# OCH Dessert Bar Demo Website
 
-Demo one page website built by Habtech for LUMA Gelato, Brisbane.
-Static site, open index.html. Demo preview only, not the live website.
+One page demo preview built for OCH Dessert Bar (Wuse 2, Abuja) by Habtech. Not the live website.
